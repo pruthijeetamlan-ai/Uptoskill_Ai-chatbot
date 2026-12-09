@@ -10,7 +10,7 @@ and frontend/backend tests.
 
 | Item | Value |
 |---|---|
-| Production URL | https://uptoskills-recreation.vercel.app |
+| Production URL | https://uptoskill-ai-chatbot.vercel.app/ |
 | Vercel project | `uptoskills-recreation` |
 | Production branch | `master` |
 | Default branch | `master` |
